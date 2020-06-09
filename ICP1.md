@@ -6,7 +6,7 @@
 
 ### Introduction:
 
-To visualize a Hadoop file in Hue 
+To combine two data files and visualize the file in Hue 
 
 ### Softwares Required:
 
