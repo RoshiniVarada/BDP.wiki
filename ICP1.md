@@ -46,6 +46,23 @@ Virtual Box,Cloudera VM
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp1/tail%20command.PNG)
 
+9.Now the data appended is considered as the third dataset and all the three inputs are placed in the input folder as follows inside the hdfs input folder.
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp1/hdfs_input_folder.PNG)
+
+10.Now the files in the input folder are merged using get merge command
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp1/getmerge_and_output.PNG)
+
+11.Now the three data sets inside the input folder can be visualised in the hue browser inside the output folder.
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp1/hdfs_final_merge.PNG)
+
+
+
+
+
+
 
 
 
