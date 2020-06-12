@@ -56,11 +56,14 @@ Virtual Box,Cloudera VM
 
 1.The Input is loaded in to hdfs inside the wordcount/primeInput folder
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp2/Outputs/PrimeInput.PNG)
-
 2.Inside the Mapper function the each and every element is passed to the combiner.The combiner combines the inputs incase if it is repeated and the unique value of the key is passed to the reducer.
 
-3.Ind
+3.Inside the reducer for every number with help of simple math logic the number is identified whether the number is prime or not.
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp2/Outputs/PrimeOutput.PNG)
+
+
+
 
 
 
