@@ -62,7 +62,7 @@ Virtual Box,Cloudera VM
 
 **Identification of duplicates inside the reducer**
 
-With the help of identifying the number of values that is mapped fro the mapper for every key we will be able to eliminate the duplicates inside the reducer.
+With the help of identifying the number of values that is mapped by the mapper for every key we will be able to eliminate the duplicates inside the reducer.
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp2/Outputs/PrimeOutput.PNG)
 
