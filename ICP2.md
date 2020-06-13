@@ -60,7 +60,8 @@ Virtual Box,Cloudera VM
 
 3.Inside the reducer for every number with help of simple math logic the number is identified whether the number is prime or not.
 
-### Identification of duplicates inside the reducer
+**Identification of duplicates inside the reducer**
+
 With the help of identifying the number of values that is mapped fro the mapper for every key we will be able to eliminate the duplicates inside the reducer.
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp2/Outputs/PrimeOutput.PNG)
