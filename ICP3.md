@@ -88,13 +88,23 @@ Bonus Question:
 7.The mapper output for the example will be 
 
 1 NODE 2:
+
 1 VALUE 1:
+
 1 VALUE 3:
+
 3 NODE 2:
+
 3 VALUE 3
+
 3 VALUE 5:
 
 and so on...
+
 8.Once after the mapping is done,It goes to the reducer and it identifies the key value node and identifies the least distance value for every node once after the node gets completed the distances mapping of that one will be the next path of the next input file.
-9.Similarly the least distances of the all the nodes in the system will be mapped and plotted in the output file.
+
+9.Similarly the least distances of the all the nodes in the system will be mapped and plotted in the output file as follows.
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp3/Outputs/bonus%20output.PNG)
+
 
