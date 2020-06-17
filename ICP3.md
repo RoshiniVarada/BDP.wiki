@@ -61,9 +61,9 @@ Hadoop jar jarname classname inputpath outputpath
 
 6.Then the output is written into the file.
 
-Bonus Question:
+# Bonus Question:
 
-**Implementing BFS and to identify the shortest distance between each and every node**
+## **Implementing BFS and to identify the shortest distance between each and every node**
 
 **Implementation:**
 
