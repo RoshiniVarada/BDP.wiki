@@ -8,6 +8,8 @@
 
 1.To perform Matrix multiplication using Map reduce
 
+2.To identify the shortest distance between the nodes in the system (BFS) Using map reduce
+
 ### Softwares Required:
 
 Virtual Box,Cloudera VM
