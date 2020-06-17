@@ -26,25 +26,25 @@ Hadoop jar jarname classname inputpath outputpath
 
 **Matrix M:**
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp3/Ouputs/Imput-M.PNG)
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp3/Outputs/Imput-M.PNG)
 
 **Matrix N:**
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp3/Ouputs/N.PNG)
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp3/Outputs/N.PNG)
 
 5.Then the output is displayed in eclipse/Intellij as follows
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp3/Ouputs/output-Matrixmultiplication.PNG)
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp3/Outputs/output-Matrixmultiplication.PNG)
 
 **6.Input in HUE Browser Matrix M**
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp3/Ouputs/M-matrix-cloudera.PNG)
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp3/Outputs/M-matrix-cloudera.PNG)
 
 **7.Input in HUE Browser Matrix N**
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp3/Ouputs/N-matrix-cloudera.PNG)
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp3/Outputs/N-matrix-cloudera.PNG)
 
 **7.Output in HUE Browser**
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp3/Ouputs/output-cloudera.PNG)
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp3/Outputs/output-cloudera.PNG)
 
 **Implementation:**
 
@@ -60,4 +60,41 @@ Hadoop jar jarname classname inputpath outputpath
 5.Then it performs the multiplication operation(Multiplication of row of the first matrix with the column of the second) and stores the values resulting to the positions in the respective i,k values(If a matrix is of the order mxn and another of nxp then the resultant will be of the order mxp).
 
 6.Then the output is written into the file.
+
+Bonus Question:
+
+**Implementing BFS and to identify the shortest distance between each and every node**
+
+**Implementation:**
+
+1.Initially the input and the output paths are set.
+
+2.The input node system that is considered in the problem is shown as below.
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp3/Outputs/Bonus%20question%20input%20diagram.PNG)
+
+3.The same input can be defined in the input file with the below format.
+
+**sourcenode <space> distance<space> destination :**
+
+4.So the input in this use case can be given as follows.
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp3/Outputs/bfs%20input.PNG)
+
+5.Inside the mapper function the inputs in the file separated by space or tab is converted to string and each character is passed into a string array.
+
+6.After that it is splitted with the column in order to make sure visting to a node is completed and the mapping will be done  in the pairs of values and nodes.
+
+7.The mapper output for the example will be 
+
+1 NODE 2:
+1 VALUE 1:
+1 VALUE 3:
+3 NODE 2:
+3 VALUE 3
+3 VALUE 5:
+
+and so on...
+8.Once after the mapping is done,It goes to the reducer and it identifies the key value node and identifies the least distance value for every node once after the node gets completed the distances mapping of that one will be the next path of the next input file.
+9.Similarly the least distances of the all the nodes in the system will be mapped and plotted in the output file.
 
