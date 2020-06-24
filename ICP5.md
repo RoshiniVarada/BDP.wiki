@@ -41,12 +41,7 @@
 	* In case if we did not set the mapper value by default value of the mappers accessing RDBMS will be 4.
 
  3.The output can be visualised in hue browser as below.
-
-    ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-1-a-3.PNG)
-   
-     Inside the file.
-
-    ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-1-a-4.PNG)
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-1-a-3.PNG)
 
 1) b).Exporting the data from HDFS to SQL.
 
