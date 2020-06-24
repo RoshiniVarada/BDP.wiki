@@ -43,6 +43,9 @@
  3.The output can be visualised in hue browser as below.
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-1-a-3.PNG)
 
+ Inside the file.
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-1-a-4.PNG)
+
 1) b).Exporting the data from HDFS to SQL.
 
     1.Create a table "student_export" in SQL.
