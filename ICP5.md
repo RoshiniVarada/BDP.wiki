@@ -42,7 +42,7 @@
 
  3.The output can be visualised in hue browser as below.
 
-    ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-1-a-3.PNG).
+    ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-1-a-3.PNG)
    
      Inside the file.
 
