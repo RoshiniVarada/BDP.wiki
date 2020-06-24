@@ -46,7 +46,7 @@
    
      Inside the file.
 
-    ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-1-a-4.PNG).
+    ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-1-a-4.PNG)
 
 1) b).Exporting the data from HDFS to SQL.
 
