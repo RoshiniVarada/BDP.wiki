@@ -97,8 +97,8 @@
 ### Exporting the data using complex data types.
 
     1.Consider the dataset which has the complex data types such as array for a single column.
-
-    ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-2-b-3.PNG).
+   
+ ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-2-b-3.PNG)
 
     2.Create the table Temperature in SQL using the folowing command.
 
@@ -109,36 +109,35 @@
    ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-2-b-5.PNG).
 
    4.Now the table in the HIVE Can be viewed in the command prompt using the below command.
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-2-b-6.PNG)
+   5.Data inside the file can be viewed in the command prompt using "cat" command.
 
-      ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-2-b-6.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-2-b-7.PNG).
 
-  5.Data inside the file can be viewed in the command prompt using "cat" command.
+   6.The data can be visualised in Hive.
 
-      ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-2-b-7.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-2-b-8.PNG).
 
-  6.The data can be visualised in Hive.
-
-      ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-2-b-8.PNG).
-
+    
 **Exporting complex data like array can be done by using "varchar" type for the temperature or otherwise by taking each value and filling it to the column.(like mytemp[0],mytemp[1]).Here in this case "varchar" is used.**
 
   7.Now the data is exported into the SQL table using the below command.
 
-      ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-2-b-9.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-2-b-9.PNG).
 
   8.The data can be viewed in the SQL table using the following command.
 
-      ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-2-b-10.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-2-b-10.PNG).
 
 ### Problem 3-Analysis of hive Data.
 
 1.To perform wordcount on movies data.
 
-    ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-3-1.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-3-1.PNG).
 
      The output can be visualised in Hive as below.
 
-     ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-3-1-1.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-3-1-1.PNG).
 
 2.To perform the analysis and statistics on movies data.
 
@@ -151,3 +150,5 @@
    ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp5/Outputs/question-3-3.PNG).
 
 For all the commands please refer to the below text.
+
+
