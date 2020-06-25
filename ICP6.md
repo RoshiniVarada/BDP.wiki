@@ -2,7 +2,7 @@
 
 # **ICP 6**
 
-## **To perform the queries using Solr**
+## **To perform the queries using SOLR**
 
 ### Creation of Instance
 
@@ -129,6 +129,84 @@ It gives the results if the attribute has an approximate value that is mentioned
 14.It gives all the results with the reviewer name like “Keood”.
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/18.PNG).
+
+
+## Question-2 Book Data Set
+
+## Creation of Instance,Schema and Collection
+
+1. solrctl instancedir --generate /tmp/stock
+
+2. gedit /tmp/stock/conf/schema.xml
+
+3. solrctl instancedir --create stock /tmp/stock
+
+4. solrctl collection --create stock
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q2/1.PNG).
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q2/2.PNG).
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q2/3.PNG).
+
+*   Here the book price is taken as type float and bookinStock is taken as Boolean
+
+### Sort
+
+It sorts based on the attribute mentioned in the sort in the order (asc or desc) as mentioned in the sort parameter.
+
+5.Gives the results of all the records with category book and bookprice in the descending order
+  q=> “catbook”:”book” ; sort=> bookprice desc
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q2/4.PNG).
+
+### Filter
+It helps in combining the queries.
+
+6.Returns the data with name like “thron” and bookprice equals to 7.99.
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q2/5.PNG).
+
+### Fuzzy Logic
+
+7.Returns the data that matches the name like “thron”
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q2/6.PNG).
+
+8.Identifies if there are any books in stock
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q2/7.PNG).
+
+9.Books with author name george.
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q2/8.PNG).
+
+10.Name of the books that exactly matches “A Game of Thrones”
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q2/9.PNG).
+
+### Proximity match
+
+11.Books which A and Thrones within the proximity of 3
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q2/10.PNG).
+
+### Boost
+
+12.Books which genre “scifi” or “fantasy” with a boosting factor and the books with overall 7 or 8.
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q2/11.PNG).
+
+13.Books with price 5.99 and genre fantasy.
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q2/12.PNG).
+
+### Range
+
+12.Books with price 3 to 8
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q2/13.PNG).
+
 
 
 
