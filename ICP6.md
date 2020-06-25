@@ -4,7 +4,7 @@
 
 ## **To perform the queries using Solr**
 
-## Creation of Instance
+### Creation of Instance
 
 1.Create the musicdata schema configuration
 
@@ -42,7 +42,7 @@ Set the unique Id at the bottom of the file to the required attribute that is se
 
 ## Question-1 Music Data Set
 
-**Keyword Matching**
+### Keyword Matching
 
 It returns the data only if the query parameter exactly matches with the field data.
 
@@ -63,7 +63,7 @@ It returns the data only if the query parameter exactly matches with the field d
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/8.PNG).
 
 
-**Wildcard Matching**
+### Wildcard Matching
 
 It returns all the data from the field mentioned in the query, if it contains the query parameter.
 
@@ -79,20 +79,24 @@ It returns all the data from the field mentioned in the query, if it contains th
 
 Here it can be observed that keyword matching is the subset of the wildcard matching.
 
-**Proximity Matching**
+
+### Proximity Matching
 
 It identifies if the attribute mentioned in the query has the keywords with the proximity factor provided.
 
 7.Returns all records whose summary has good in the range of 4.
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/11.PNG).
-## Boost
+
+
+### Boost
 
 8.It gives importance to the attributes which has a boosting factor. The boosting factor taken in this case is 1.5 but in fact this is a variable factor it can be 2,3,5 etc.
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/12.PNG).
 
-## Range Queries
+
+### Range Queries
 
 It gives the results whose attribute value falls in the range mentioned.
 
@@ -116,14 +120,15 @@ It gives the results whose attribute value falls in the range mentioned.
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/17.PNG).
 
-## Fuzzy logic
+
+### Fuzzy logic
 
 It gives the results if the attribute has an approximate value that is mentioned in the query parameters.
 
 
 14.It gives all the results with the reviewer name like “Keood”.
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/18.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/18.PNG).
 
 
 
