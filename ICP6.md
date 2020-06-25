@@ -208,6 +208,12 @@ It helps in combining the queries.
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q2/13.PNG).
 
 
+The schemas and the commands can be found in the below link
+
+
+https://github.com/RoshiniVarada/BDP/tree/master/Icp6/Commands%20and%20schema
+
+
 
 
 
