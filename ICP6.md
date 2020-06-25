@@ -15,11 +15,11 @@
 
    “gedit /tmp/musicdata/conf/schema.xml”
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/3.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/3.PNG).
 
 Set the unique Id at the bottom of the file to the required attribute that is set at the beginning of the schema creation.
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/4.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/4.PNG).
 
 
 3.creation of instance directory
@@ -31,13 +31,13 @@ Set the unique Id at the bottom of the file to the required attribute that is se
 
       “solrctl collection --create musicdata”
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/1.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/1.PNG).
 
 5.After creating the collection open the solr browser in the cloudera web browser and selection the created collection on the leftside dropdown and go into the documents in the collection.
 
 6.In the documents section select the document type to csv.Then copy paste all the data inside the music dataset csv file to the documents field and submit the document.
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/2.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/2.PNG).
 
 
 ## Question-1 Music Data Set
@@ -48,19 +48,19 @@ It returns the data only if the query parameter exactly matches with the field d
 
 1.Searching a keyword “Michael” in the data set.
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/5.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/5.PNG).
 
 2.Searching a phrase in the dataset.
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/6.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/6.PNG).
 
 3.Searching at a time for two different values using “and” operation.
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/7.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/7.PNG).
 
 4.Performing AND & OR operation.
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/8.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/8.PNG).
 
 
 **Wildcard Matching**
@@ -69,11 +69,11 @@ It returns all the data from the field mentioned in the query, if it contains th
 
 5.Searching all instances of the keyword Michael in the name attribute.
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/9.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/9.PNG).
 
 6.Returns all the instances where the reviewText string starts with “Not” and ends with “vibration”.
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/10.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/10.PNG).
 
 **Inference**
 
@@ -85,12 +85,12 @@ It identifies if the attribute mentioned in the query has the keywords with the 
 
 7.Returns all records whose summary has good in the range of 4.
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/11.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/11.PNG).
 ## Boost
 
 8.It gives importance to the attributes which has a boosting factor. The boosting factor taken in this case is 1.5 but in fact this is a variable factor it can be 2,3,5 etc.
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/12.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/12.PNG).
 
 ## Range Queries
 
@@ -98,23 +98,23 @@ It gives the results whose attribute value falls in the range mentioned.
 
 9.Finds all the data whose overall rating is between 3 to 4 includes 3 and 4.
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/13.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/13.PNG).
 
 10.Finds all the data whose overall rating is greater than or equal to 4
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/14.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/14.PNG).
 
 11.Finds all the data whose overall rating is less than or equal to 4
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/15.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/15.PNG).
 
 12.Finds all the data whose overall rating is not equal to 5
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/16.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/16.PNG).
 
 13.Returns all the data that contains the overall field.
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/Outputs/q1/17.PNG).
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp6/outputs/q1/17.PNG).
 
 ## Fuzzy logic
 
