@@ -155,13 +155,16 @@ $$ column.charAt(0).toUpperCase() + column.slice(1) $$;
 
 select displayname (lastname) from employee ;
 
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp7/screenshots/11.PNG)
+
 
 3. Display the data of the people whose name starts with “s” using the following command.
 
 select displayname (lastname) from employee where lastname like 's%';
 
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp7/screenshots/11.PNG)
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp7/screenshots/15.PNG)
+
 
 **BONUS QUESTION-2-Display the length of the lastname**
 
