@@ -11,6 +11,7 @@ To install Cassandra and to perform query analysis using Cassandra.
 ## Softwares Required
 
 Cassandra
+
 Python2
 
 ### Steps for installation of cassandra
