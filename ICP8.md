@@ -85,6 +85,10 @@ The input which we are giving will be splitted into lines and later in to words 
 9.The input of the Hadoop wordcount is as follows.
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/7.png)
+
+The flow of the program is as follows.
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/28.png)
  
 10.The input file is splitted into lines using the flat map
 
