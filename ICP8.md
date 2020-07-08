@@ -119,7 +119,11 @@ The output after flat map
 
 3.The count() function is used to calculate the number of words in the input .Here the input contains all the values in the words with the filter as “Roshini”.
  
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/14.png)
+ 
 4.The top() function is used to display the top words after flat map in the file.Here top 8 values are displayed.
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/15.png) 
  
 5.The take() function helps to take the first fixed number of values in the input.
 
@@ -139,7 +143,7 @@ The input here is
 
  is the output.
  
-
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/16.png) 
 
 ### Question 2
 
