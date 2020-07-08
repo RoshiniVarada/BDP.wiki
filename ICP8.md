@@ -146,10 +146,7 @@ The input here is
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/16.png) 
 
 
-### Question 2
-
-
-Secondary Sort:
+### Question 2 - Secondary Sort:
 
 
 1.The input file for the secondary sort is
