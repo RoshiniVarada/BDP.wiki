@@ -154,12 +154,12 @@ Secondary Sort:
 
 1.The input file for the secondary sort is
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/20.png) 
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/20.PNG) 
 
 2.Now map the inputs of k1-k2,k4.
 
 
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/21.png) 
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/21.PNG) 
 
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/22.png) 
