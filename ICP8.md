@@ -145,7 +145,53 @@ The input here is
  
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/16.png) 
 
+
 ### Question 2
+
+
+Secondary Sort:
+
+
+1.The input file for the secondary sort is
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/20.png) 
+
+2.Now map the inputs of k1-k2,k4.
+
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/21.png) 
+
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/22.png) 
+ 
+ 
+3.Grouping the data with the key-value pairs and mapping the data correspondingly.
+
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/23.png) 
+
+ 
+4.The output after mapping the key-value pairs.
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/24.png) 
+
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/25.png) 
+ 
+ 
+5.Now setting the partitions or the number of reducers to 1 to match the output given.(The default reducers or partitions is 2)
+
+
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/26.png) 
+
+ 
+6.The output after partition is as follows.
+
+ 
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp8/outputs/27.png) 
+
+
 
 
 
