@@ -115,11 +115,11 @@ The output after flat map
 
 
  
-**Two Spark Actions**
+**Two Spark Transformations and Actions**
 
-1.The spark actions involved here are map and flatmap.
+1.The spark transformations involved here are map and flatmap.
 
-2.And the transformations are count() , map() and take()
+2.And the actions are count() , map() and take()
 
 3.The count() function is used to calculate the number of words in the input .Here the input contains all the values in the words with the filter as “Roshini”.
  
