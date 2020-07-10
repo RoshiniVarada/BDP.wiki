@@ -17,7 +17,7 @@ Winutils
 Intellij with scala plugin
 
 
-### 1.KMEANS CLUSTERING ALGORITHM
+### QUESTION1-KMEANS CLUSTERING ALGORITHM
 
 It is an unsupervised learning algorithm where we group similar type of observations based on the distance between them and also by their centres we will grouping them into clusters.
 
@@ -48,7 +48,7 @@ The output is as follows.
 
  
 
-###2 MERGE SORT
+### QUESTION 2 - MERGE SORT
 
 1.Created a method called merge sort which takes a list as input and it splits the list to the center until the center element becomes 0.
 
@@ -59,16 +59,16 @@ The output is as follows.
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp9/outputs/6.png)
  
 
-Input:
+**Input:**
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp9/outputs/7.png)
  
-Output:
+**Output:**
  
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp9/outputs/8.png)
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp9/outputs/8.PNG)
  
  
-### DFS
+### QUESTION 3 -DFS
 
 The DFS algorithm helps us to identify whether there is any path between any two nodes. It starts at the child of one node until it reaches another node.
 
@@ -87,7 +87,7 @@ Which means 1 has a connection with 7 and 9 and 7 has it with 1 and 8 and 8 has 
 
 4.And finally the output will be list of the nodes taken in the reverse order.
 
-### Output:
+**Output:**
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp9/outputs/11.png)
 
