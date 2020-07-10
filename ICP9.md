@@ -98,7 +98,7 @@ Which means 1 has a connection with 7 and 9 and 7 has it with 1 and 8 and 8 has 
 ### Video link:
 
 
-
+https://youtu.be/7IM6T3LxpYc
 
 
 
