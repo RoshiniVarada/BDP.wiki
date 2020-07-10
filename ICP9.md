@@ -2,7 +2,7 @@
 
 # **ICP 9**
 
-## **To perform operations of wordcount and secondary sort in scala and spark**
+## **To perform operations of Kmeans and Mergesort and DFS in scala and spark**
 
 ### Introduction
 
@@ -21,7 +21,7 @@ Intellij with scala plugin
 
 It is an unsupervised learning algorithm where we group similar type of observations based on the distance between them and also by their centres we will grouping them into clusters.
 
-1.Here the number of clusters are selected randomly that is the k value.
+1.Here the number of clusters are selected randomly that is the k value.Here the crimedata dataset is taken as input.
 
 2.The number of inputs range is also randomly selected.
 
