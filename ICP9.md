@@ -84,7 +84,8 @@ Which means 1 has a connection with 7 and 9 and 7 has it with 1 and 8 and 8 has 
 2.The input is starts with 1 which is passed in to a DFS method there will be one more method called DFS0 inside DFS which is a recursive function.
 
 3.The function goes to another node once if a node is already visited once it is visited it goes to the next node.
-![](https://github.com/RoshiniVarada/BDP/blob/master/Icp9/outputs/12.png)
+
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp9/outputs/12.PNG)
 
 4.And finally the output will be list of the nodes taken in the reverse order.
 
