@@ -125,7 +125,7 @@ The columns in the dataframe generated with schema.
 
 ### BONUS QUESTION 2
 
-**Covariance or correlation can be performed on any two columns on dataframe that has integer ,float or double type but not string or object type. The dataframe that we have used consists of only one integer type column ie; age.Hence applying one hot encoding to the columns of other data to convert them to the int or double type.**
+**Covariance or correlation can be performed on any two columns on dataframe that has integer ,float or double type but not string or object type. The dataframe that we have used consists of only one integer type column ie; age.Hence applying String indexing to the columns of other data to convert them to the int or double type.**
 
   
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp10/Outputs/16.PNG)
