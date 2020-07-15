@@ -173,7 +173,8 @@ If two columns are varying with each other inversely the correlation factor is n
 
 
 
-
+YouTube Link:
+https://youtu.be/Z8QnQr9HpJY
 
 
 
