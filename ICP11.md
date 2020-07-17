@@ -16,7 +16,7 @@ Pycharm
 
 ### QUESTION 1  
 
-**Spark Streaming using Log File Generator **
+**Spark Streaming using Log File Generator**
 
 1.Taken a text file called lorem.txt to generate log files.
 
@@ -59,7 +59,7 @@ So the output after streaming is
 
 ### QUESTION 2
 
-**Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket. **
+**Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket.**
 
 1.Install the netcat package from the link provided below and give nc as password while extracting.
 
