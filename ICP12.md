@@ -148,8 +148,7 @@ In this code we are creating the in and out degree views and selecting the indeg
 
 ### Video link:
 
-
-
+https://youtu.be/1uuGU_zzBE8
 
 
 
