@@ -20,6 +20,8 @@ Intellij with scala plugin
 ### Initial setup:
 Create the project and update the below dependencies for graphframes in the build.sbt file.
 
+![](https://github.com/RoshiniVarada/BDP/blob/master/Icp12/outputs/33.PNG).
+
 ### QUESTION 1
 
 ### 1. Import the dataset as a csv file and create data frames directly on import then create graph out of the data frame created.
