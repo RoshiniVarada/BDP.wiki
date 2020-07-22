@@ -101,7 +101,7 @@ In this code we are finding the motif as we are writing the pattern for the subg
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp12/outputs/20.PNG).
 
-12.Apply Stateful Queries.
+### 12.Apply Stateful Queries.
 
 This code is to find the motif by carrying state along the path.
 
@@ -109,7 +109,7 @@ This code is to find the motif by carrying state along the path.
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp12/outputs/30.PNG).
 
-13.Subgraphs with a condition.
+### 13.Subgraphs with a condition.
 
 This is the code to retrieve all the data which has trip duration greater than 600.
 
