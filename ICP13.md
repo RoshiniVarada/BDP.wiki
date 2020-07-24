@@ -86,3 +86,7 @@ The label propagation algorithm  assigns labels to previously unlabeled nodes in
 Search from Japan Town to MLK library
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp13/outputs/15.PNG).
+
+**YouTube Link:**
+
+https://youtu.be/TrKqQ3k95io
