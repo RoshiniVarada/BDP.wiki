@@ -2,7 +2,7 @@
 
 # **ICP 14**
 
-## **Graph Frames and GraphXAlgorithms**
+## **Apache SparkMLIB**
 
 ### Introduction
 
