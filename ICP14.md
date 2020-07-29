@@ -41,7 +41,10 @@ Install pyspark,findspark and initialize the findspark.
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp14/outputs/5.PNG).
 
-### Question1: Classification:Decision Tree
+Inference:
+The smoothing value is increased here to normalize the data so that the features with zero or very higher probabilities may not effect the average probable features.From the above it can be observed that the increase in smoothing factor increases the accuracy
+
+### Question1: Classification:Decision Tree 
 
 Applied Decision tree algorithm on the created train and test data from the input data frame and got the accuracy.
 
