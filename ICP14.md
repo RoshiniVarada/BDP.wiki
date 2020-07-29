@@ -6,7 +6,7 @@
 
 ### Introduction
 
-To Analyse the Machine Learning algorithms using Apache Ml Libraries
+To Analyse the Machine Learning algorithms using PySpark ML Libraries
 
 ### Softwares Required
 
@@ -19,7 +19,7 @@ Jupiter Notebook
 
 ### Initial setup:
 
-Install pyspark,graphframes,findspark and install the graph frames jar file from the spark website.
+Install pyspark,findspark and initialize the findspark.
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp14/outputs/1.PNG).
 
