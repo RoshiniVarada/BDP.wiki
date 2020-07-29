@@ -81,3 +81,7 @@ Created dataframe using the given data set and applied Linear Regression algorit
 Applied logistic regression algorithm on the same dataframe which has been created for linear regression.
 
 ![](https://github.com/RoshiniVarada/BDP/blob/master/Icp14/outputs/12.PNG).
+
+**YouTube Link**
+
+https://youtu.be/CZ30Z8rElcI
